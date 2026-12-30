@@ -1,0 +1,16 @@
+<html>
+    <body>
+        <h1 id="heading">My heading tag</h1>
+        <button id="btn">click</button>
+
+
+        <script>
+            let btn = document.getElementById("btn")
+            let heading = document.getElementById("heading")
+
+            btn.addEventListener("click" , function show(){
+                heading.innerHTML="TEXT CHANGED....."
+            })
+        </script>
+    </body>
+</html>
