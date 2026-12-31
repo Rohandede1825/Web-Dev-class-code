@@ -1,0 +1,50 @@
+<html>
+
+<head>
+    <style>
+        #h1{
+            color: red;
+            
+        }
+
+        #submit{
+            border: 1px solid white;
+            padding: 10px;
+            color: white;
+            background-color: blue;
+            border-radius: 30px;
+            
+        }
+
+        #submit:hover{
+            background-color: rgb(13, 13, 72);
+            cursor: pointer;
+        }
+
+        .box{
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+
+
+</head>
+
+<body>
+   <div class="box">
+     <h1 id="h1">Not submited</h1><br><br>
+    <button id="submit">submit</button>
+   </div>
+
+ <script>
+        let h1 = document.getElementById("h1")
+        let submit = document.getElementById("submit")
+
+        submit.addEventListener("click", function show() {
+            h1.innerHTML = "Submited...!"
+            h1.style.color="green"
+        })
+    </script>
+</body>
+
+</html>
